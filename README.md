@@ -38,7 +38,7 @@ Add Python, NetworkX, or Matplotlib only if the team supplies the original scrip
 
 The team reported 890 simulated alerts. Nmap scanning was the most frequent signature with 210 detections. Other simulated scenarios included SSH brute force, DNS tunneling, beaconing, SMB lateral movement, web probing, unusual TLS traffic, and cleartext login attempts.
 
-The team reported `203.0.113.25` as the most active suspicious source, and the DNS server `192.168.50.2` and web server `192.168.50.3` as high-activity destinations. These figures and rankings are documented team findings. The original event files still need to be added to this repository package for independent reproduction.
+The team reported `203.0.113.25` as the most active suspicious source, and the DNS server `192.168.50.2` and web server `192.168.50.3` as high-activity destinations. These figures and rankings are documented team findings. The simulated event logs, alert summary, and rules are available in [Suricata](Suricata/). The node and edge tables and graph exports are available in [Gephi](Gephi/). still need to be added to this repository package for independent reproduction.
 
 ## Zeek implementation
 
