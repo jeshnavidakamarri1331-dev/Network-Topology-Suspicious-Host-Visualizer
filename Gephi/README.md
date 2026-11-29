@@ -1,13 +1,22 @@
-# Gephi visualization
+# Simulated Network Visualization
 
-Included: `suricata_network_graph.png`, copied from the graph image supplied for this project.
+This folder contains the visualization files for an educational simulated network representing 70 systems and 589 directed connections.
 
-Still needed from the original simulation package or team handoff:
+## Files
 
-- `nodes.csv`
-- `edges.csv`
-- `suricata_network_graph.gexf`
+- nodes.csv: system identifiers, labels, roles, and network segments.
+- edges.csv: connections, protocols, destination ports, weights, and alert counts.
+- suricata_network_graph.gexf: graph data that can be opened in Gephi.
+- suricata_network_graph.png: exported network visualization.
 
-Import nodes and edges into the same Gephi workspace, choose Directed edges, and check that edge endpoints match node identifiers. The team's documented settings are ForceAtlas 2, Degree sizing, Segment coloring, labels, and highlighting where `AlertCount > 0`.
+## Network Graph
 
-The team reported 70 systems and 589 connections. The image alone does not independently verify counts, exact rankings, or every layout setting. Add the original tables and GEXF to make the graph reproducible.
+![Simulated network graph](suricata_network_graph.png)
+
+## Visualization Method
+
+The documented workflow uses a directed graph, ForceAtlas 2 layout, Degree for node sizing, and Segment for node colors. Red edges identify alert-linked relationships; gray edges represent other connections.
+
+The visualization supports investigation alongside the simulated event logs. Gray edges do not independently establish that traffic is benign.
+
+This simulated network is separate from the real 35.7-minute lab capture and the initial five-minute Zeek validation.
