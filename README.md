@@ -60,13 +60,12 @@ The documented Gephi workflow uses a directed graph, ForceAtlas 2, Degree for no
 
 | Folder | Contents |
 | --- | --- |
-| `suricata/` | Dataset instructions and analysis commands. Add original simulated logs, summary, and rules. |
-| `zeek/` | Zeek implementation summary. Add approved logs labeled by source capture. |
-| `gephi/` | Supplied graph PNG. Add original node/edge tables and GEXF project. |
-| `scripts/` | Instructions for adding actual project scripts. |
-| `docs/` | Project report, design, collection metadata, and submission checklist. |
+| `Suricata/` | Simulated event logs, alert summary, local rules, and dataset documentation. |
+| `zeek/initial-validation/` | Initial five-minute capture logs, connection exports, metadata, and findings. |
+| `Gephi/` | Node and edge tables, the GEXF graph file, and the PNG network visualization. |
+| `Documentation/` | Project report, network design, capture metadata, and submission checklist. |
 
-This is a prepared repository package, not a complete raw-data archive. See [the submission checklist](Documentation/submission-checklist.md) for files that still need to be supplied.
+Raw packet captures are excluded from this repository. See the [submission checklist](Documentation/submission-checklist.md) for the evidence review.
 
 ## Team contributions
 
