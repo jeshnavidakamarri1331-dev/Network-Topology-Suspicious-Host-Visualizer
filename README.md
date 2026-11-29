@@ -48,7 +48,7 @@ Zeek generated connection, DNS, HTTP, SSH, packet-filter, and unusual-event logs
 
 The supplied graph represents the larger simulated network. Device colors distinguish groups. Red edges indicate alert-linked relationships and gray edges represent the other connections. A gray edge does not independently prove benign traffic.
 
-![Simulated network visualization](gephi/suricata_network_graph.png)
+![Simulated network visualization](Gephi/suricata_network_graph.png)
 
 The documented Gephi workflow uses a directed graph, ForceAtlas 2, Degree for node sizing, Segment for node color, labels, and highlighting for `AlertCount > 0`.
 
@@ -62,7 +62,7 @@ The documented Gephi workflow uses a directed graph, ForceAtlas 2, Degree for no
 | `scripts/` | Instructions for adding actual project scripts. |
 | `docs/` | Project report, design, collection metadata, and submission checklist. |
 
-This is a prepared repository package, not a complete raw-data archive. See [the submission checklist](docs/submission-checklist.md) for files that still need to be supplied.
+This is a prepared repository package, not a complete raw-data archive. See [the submission checklist](Documentation/submission-checklist.md) for files that still need to be supplied.
 
 ## Team contributions
 
