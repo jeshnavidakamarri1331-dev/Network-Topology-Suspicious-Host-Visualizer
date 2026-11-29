@@ -42,7 +42,11 @@ The team reported `203.0.113.25` as the most active suspicious source, and the D
 
 ## Zeek implementation
 
-Zeek generated connection, DNS, HTTP, SSH, packet-filter, and unusual-event logs during initial validation. Only upload logs that actually exist. A `notice.log` file is not required if Zeek did not generate one. See [the Zeek summary](zeek/zeek-summary.md).
+Zeek 8.0.10 was used to process the initial five-minute packet capture and generate structured network logs. This validation produced 286 connection records, along with DNS, HTTP, SSH, packet-filter, and unusual-event logs.
+
+The logs and exported findings are available in [Initial Zeek Validation](zeek/initial-validation/README.md).
+
+These results belong to the initial five-minute capture. They are separate from the later 35.7-minute capture and the simulated network.
 
 ## Network visualization
 
