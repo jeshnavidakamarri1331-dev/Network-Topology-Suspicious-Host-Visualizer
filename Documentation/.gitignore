@@ -1,0 +1,27 @@
+# Captures and private raw data
+*.pcap
+*.pcapng
+*.cap
+private-data/
+# Credentials and access configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.ovpn
+wg*.conf
+*wireguard*.conf
+id_rsa*
+id_ed25519*
+credentials*
+# Local files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# Tool result logs are intentional project evidence; do not blanket-ignore *.log.
