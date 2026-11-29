@@ -24,8 +24,8 @@ The supplied graph displays device groups and communication relationships. Red e
 
 ## Evidence and limitations
 
-The supplied graph image is included. Original simulation logs, CSV tables, rules and GEXF are still needed in this prepared package for independent reproduction. No graph-generation Python script was supplied. The project has not established detection accuracy or a false-positive rate from labeled real traffic. Simulated alerts do not demonstrate compromise of a real organization.
+The repository includes simulated event logs, an alert summary, rules, node and edge tables, a GEXF graph file, and the exported graph image. The uploaded data contains 70 systems, 589 connections, and 890 simulated alerts, including 210 Nmap scan alerts.
 
-## Conclusion
+The uploaded Zeek results belong to the initial five-minute validation capture. Metadata documents the separate 35.7-minute capture, but completed Zeek or Suricata analysis of that longer capture has not been verified.
 
-The project demonstrates an implemented collection and analysis workflow and a larger simulated visualization. Keeping datasets separate preserves a clear link between each finding and its evidence. Future work can correlate longer-capture packet evidence with analyzer results and evaluate detection quality.
+No original graph-generation Python script was supplied. Detection accuracy and false-positive rates were not evaluated against labeled real traffic. The simulated alerts do not demonstrate compromise of a real organization.
